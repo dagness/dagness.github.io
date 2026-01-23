@@ -7,7 +7,7 @@ classes: wide
 I am an Assistant Professor of Economics at the University of Maryland, College Park. I completed my PhD in Agricultural and Resource Economics at UC Berkeley in 2024.
 My research focuses on urbanization, agricultural transformation, and social networks in East Africa. <br>
 
-Office Hours:
+Office Hours: <br>
 Grad students (Wednesday 3:30-5:00), please reserve a slot [here](https://calendar.app.google/XMZpeoJwE2fTvKUA6). <br>
 Undergraduates (Monday 3:30-5:30), please reserve a slot [here](https://calendar.app.google/ocVGduqZG2LniyUB8).
 
