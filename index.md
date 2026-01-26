@@ -19,7 +19,7 @@ Review of Economic Studies, 2025. <br>
 ## Working Papers
 1. [Housing and Human Capital: Condominiums in Ethiopia]({{ site.url }}/assets/hhc_jmp.pdf) - with T. Getahun <br>
 [3ie Registry](https://ridie.3ieimpact.org/index.php?r=study/detailView&id=1169) JMP <br>
-1. [Don't know, don't care? Experimental evidence on barriers to responsive public services in Ethiopia]({{ site.url }}/assets/dndc_jan23.pdf) - with [P. Dupas](https://web.stanford.edu/~pdupas/), T. Getahun, F. Negash <br>
+1. Don't know, don't care? Experimental evidence on barriers to responsive public services in Ethiopia - with [P. Dupas](https://web.stanford.edu/~pdupas/), T. Getahun, F. Negash <br>
 [AEA RCT Registry - 0002114](https://www.socialscienceregistry.org/trials/2114) <br>
 1. Networks and Misallocation in Agriculture - with [F. Kondylis](https://sites.google.com/site/decrgkondylis/), [J. Loeser](http://johnloeser.github.io/), [J. Magruder](https://are.berkeley.edu/~jmagruder/) <br>
 [AEA RCT Registry - 0004697](https://www.socialscienceregistry.org/trials/4697) Draft available upon request. <br>
