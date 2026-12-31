@@ -31,14 +31,14 @@ Draft available upon request.
 
 ## Works in Progress
 
+1. Housing Supply and Labor Market Access in an Urbanizing City - with Z. Khan <br>
+1. Firm Search and the Demand for Skills in Online Labor Markets: Evidence from Ethiopia - with T. Getahun, [Y. Ho](https://www.yuen-ho.com/), S. Sensarma <br>
+Pilot Ongoing <br>
+1. Exporting and Firm Networks: AGOA's Revocation in Ethiopia - with [L. Caloi](https://www.luigicaloi.com/), [A. Shiferaw](https://www.wm.edu/as/economics/faculty-directory/shiferaw_a.php), [E. Verhoogen](https://www.columbia.edu/~ev2124/) <br>
 1. Self-timed Credit Contracts: Evidence from Kenyan Farmers - with [T. Baseler](https://sites.google.com/view/travisbaseler), [S. Chassang](https://www.sylvainchassang.org/), [P. Dupas](https://web.stanford.edu/~pdupas/), [E. Snowberg](https://eriksnowberg.com/) <br>
 [AEA RCT Registry - 0002949](https://www.socialscienceregistry.org/trials/2949) Data collection complete. <br>
 1. Sustainable Agricultural Intensification and Food Security Project - with [F. Kondylis](https://sites.google.com/site/decrgkondylis/), [J. Loeser](http://johnloeser.github.io/), [J. Magruder](https://are.berkeley.edu/~jmagruder/) <br>
 Data collection complete. <br>
-1. Wages, Labor Poaching, and Foreign Competition: Evidence from Ethiopia - with G. Abebe <br>
-Pilot complete. <br>
-1. Job search and labor market access in urban Ethiopia - with T. Getahun <br> 
-Pilot ongoing. <br>
 
 ## Other Research
 1. African Urbanization and Development Research Initiative <br>
