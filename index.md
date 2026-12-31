@@ -19,9 +19,9 @@ Review of Economic Studies, 2025. <br>
 ## Working Papers
 1. [Housing and Human Capital: Condominiums in Ethiopia]({{ site.url }}/assets/hhc_jmp.pdf) - with T. Getahun <br>
 [3ie Registry](https://ridie.3ieimpact.org/index.php?r=study/detailView&id=1169) Submitted. <br>
-1. [Networks and Misallocation in Agriculture]({{ site.url }}/assets/sn_misallocation.pdf) - with [F. Kondylis](https://sites.google.com/site/decrgkondylis/), [J. Loeser](http://johnloeser.github.io/), [J. Magruder](https://are.berkeley.edu/~jmagruder/) <br>
+1. [Social Networks and Factor Misallocation in Agriculture]({{ site.url }}/assets/sn_misallocation.pdf) - with [F. Kondylis](https://sites.google.com/site/decrgkondylis/), [J. Loeser](http://johnloeser.github.io/), [J. Magruder](https://are.berkeley.edu/~jmagruder/) <br>
 [AEA RCT Registry - 0004697](https://www.socialscienceregistry.org/trials/4697) <br>
-1. Commodity Price Uncertainty and the Demand for Price Insurance - with [D. Maggio](https://www.danmaggio.com/), [J. Silver](https://www.jedediahsilver.com/) <br>
+1. Demand for Price Insurance and the Cost of Price Risk - with [D. Maggio](https://www.danmaggio.com/), [J. Silver](https://www.jedediahsilver.com/) <br>
 [AEA RCT Registry - 19208](https://www.socialscienceregistry.org/trials/19208) Draft available upon request. <br>
 1. Don't know, don't care? Experimental evidence on barriers to responsive public services in Ethiopia - with [P. Dupas](https://web.stanford.edu/~pdupas/), T. Getahun, F. Negash <br>
 [AEA RCT Registry - 0002114](https://www.socialscienceregistry.org/trials/2114) Draft available upon request. <br>
